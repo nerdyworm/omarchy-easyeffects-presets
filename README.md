@@ -17,7 +17,7 @@ The widget reads presets from EasyEffects, shows the active preset in the bar, a
 
 ## Requirements
 
-- [Omarchy](https://omarchy.org/) with shell plugin support
+- [Omarchy](https://omarchy.org/) 4.5 or later
 - [EasyEffects](https://github.com/wwmm/easyeffects)
 - At least one saved EasyEffects output preset
 - `jq` (included with Omarchy)

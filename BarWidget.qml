@@ -138,7 +138,7 @@ BarWidget {
         refreshActive();
     }
 
-    IpcHandler {
+    ShellIpc {
         function status() : string {
             return JSON.stringify({
                 "active": root.activePreset,
